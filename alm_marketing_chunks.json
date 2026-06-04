@@ -1,0 +1,407 @@
+{
+  "generated_at_utc": "2026-05-20T04:28:52.272324Z",
+  "documents": [
+    {
+      "source_url": "https://business.adobe.com/products/learning-manager/adobe-learning-manager.html",
+      "product": "Adobe Learning Manager",
+      "page_type": "Marketing — Product Page",
+      "page_title": "Adobe Learning Manager | Adobe Experience Manager",
+      "chunk_count": 24
+    }
+  ],
+  "total_chunks": 24,
+  "chunks": [
+    {
+      "id": "345cd9a5-0c2f-4fda-b798-7a44a65032a0",
+      "source_url": "https://business.adobe.com/products/learning-manager/adobe-learning-manager.html",
+      "product": "Adobe Learning Manager",
+      "page_type": "Marketing — Product Page",
+      "section_title": "Adobe Learning Manager",
+      "heading_path": [],
+      "part": 1,
+      "parts_total": 1,
+      "char_count": 42,
+      "token_estimate": 10,
+      "text": "- Home\n- Products\n- Adobe Learning Manager"
+    },
+    {
+      "id": "6de386e5-b370-4c6b-95ba-5a259bba7da5",
+      "source_url": "https://business.adobe.com/products/learning-manager/adobe-learning-manager.html",
+      "product": "Adobe Learning Manager",
+      "page_type": "Marketing — Product Page",
+      "section_title": "Personalize learning for your customers, partners, and employees.",
+      "heading_path": [
+        "ADOBE LEARNING MANAGER",
+        "Personalize learning for your customers, partners, and employees."
+      ],
+      "part": 1,
+      "parts_total": 1,
+      "char_count": 456,
+      "token_estimate": 114,
+      "text": "Tailor learning for every audience with adaptive, AI-driven experiences. Adobe Learning Manager gives you powerful automations and workflows to simplify administrative tasks and scale your programs quickly.\n\nBook a demo | Book a demo ADOBE LEARNING MANAGER\n\nhttps://main--da-bacom--adobecom.aem.page/fragments/products/banners/learning-manager/request-demo\n\nhttps://main--da-bacom--adobecom.aem.page/fragments/products/learning-manager/learning-summit-2026"
+    },
+    {
+      "id": "61a2c565-83a8-4642-9342-0fd223b55795",
+      "source_url": "https://business.adobe.com/products/learning-manager/adobe-learning-manager.html",
+      "product": "Adobe Learning Manager",
+      "page_type": "Marketing — Product Page",
+      "section_title": "Effortless training for learners, simplified work for admins.",
+      "heading_path": [
+        "ADOBE LEARNING MANAGER",
+        "Effortless training for learners, simplified work for admins."
+      ],
+      "part": 1,
+      "parts_total": 1,
+      "char_count": 131,
+      "token_estimate": 32,
+      "text": "- Personalized learning\n- Blended learning\n- Learner engagement\n- On-brand learning\n- Simplified admin workflows\n- Enterprise-ready"
+    },
+    {
+      "id": "d40eeddc-e8de-411d-939f-9f7e6b97173d",
+      "source_url": "https://business.adobe.com/products/learning-manager/adobe-learning-manager.html",
+      "product": "Adobe Learning Manager",
+      "page_type": "Marketing — Product Page",
+      "section_title": "Scale personalized learning journeys for all audiences.",
+      "heading_path": [
+        "ADOBE LEARNING MANAGER",
+        "Effortless training for learners, simplified work for admins.",
+        "Scale personalized learning journeys for all audiences."
+      ],
+      "part": 1,
+      "parts_total": 1,
+      "char_count": 501,
+      "token_estimate": 125,
+      "text": "Build programs tailored to the skills, preferences, and interests of each learner.\n\n- Create programs using powerful nested learning paths that adapt to individual needs.\n- Help learners discover valuable content with intelligent, AI-powered search that interprets user intent.\n- Provide AI-powered content recommendations based on product, as well as learner role and proficiency level.\n- Customize experiences using branded logos and mastheads for distinct groups.\n\nLearn about personalized learning"
+    },
+    {
+      "id": "84be9f8f-aee7-4f19-a5c9-ecad8ef440ca",
+      "source_url": "https://business.adobe.com/products/learning-manager/adobe-learning-manager.html",
+      "product": "Adobe Learning Manager",
+      "page_type": "Marketing — Product Page",
+      "section_title": "Craft flexible learning experiences with integrated delivery.",
+      "heading_path": [
+        "ADOBE LEARNING MANAGER",
+        "Effortless training for learners, simplified work for admins.",
+        "Craft flexible learning experiences with integrated delivery."
+      ],
+      "part": 1,
+      "parts_total": 1,
+      "char_count": 590,
+      "token_estimate": 147,
+      "text": "Combine classroom, virtual, and online course types to create impactful and measurable blended learning programs.\n\n- Create online, instructor-led, and virtual instructor-led training courses, as well as combined module formats within the same course.\n- Easily create blended learning programs using one parent path and multiple child paths.\n- Build multilingual certification programs using nested paths that combine classroom, virtual, and self-paced modules.\n- Integrate with Adobe Connect to create immersive and engaging live virtual training experiences.\n\nLearn about blended learning"
+    },
+    {
+      "id": "0fb02212-2509-417e-a143-b78de1645327",
+      "source_url": "https://business.adobe.com/products/learning-manager/adobe-learning-manager.html",
+      "product": "Adobe Learning Manager",
+      "page_type": "Marketing — Product Page",
+      "section_title": "Boost learning with proven engagement strategies.",
+      "heading_path": [
+        "ADOBE LEARNING MANAGER",
+        "Effortless training for learners, simplified work for admins.",
+        "Boost learning with proven engagement strategies."
+      ],
+      "part": 1,
+      "parts_total": 1,
+      "char_count": 536,
+      "token_estimate": 134,
+      "text": "Drive business impact with experiences that increase engagement and retain learners.\n\n- Leverage behavior-based gamification tactics to motivate learners and infuse learning into everyday work.\n- Encourage social learning with peer groups and discussion boards.\n- Offer diverse content formats directly in your learning management system (LMS), website, or mobile app — without interruptions or distractions.\n- Integrate learning content into third-party platforms such as Microsoft Teams and Salesforce.\n\nLearn about learner engagement"
+    },
+    {
+      "id": "e5d12eb4-a3b3-43a3-bb0c-3f2863d7f5ac",
+      "source_url": "https://business.adobe.com/products/learning-manager/adobe-learning-manager.html",
+      "product": "Adobe Learning Manager",
+      "page_type": "Marketing — Product Page",
+      "section_title": "Create branded experiences for a variety of use cases.",
+      "heading_path": [
+        "ADOBE LEARNING MANAGER",
+        "Effortless training for learners, simplified work for admins.",
+        "Create branded experiences for a variety of use cases."
+      ],
+      "part": 1,
+      "parts_total": 1,
+      "char_count": 630,
+      "token_estimate": 157,
+      "text": "Deliver consistent, high quality course content across devices using native integrations and easy workflows.\n\n- Build engaging and customized web-based experiences through seamless CMS integrations, including native support for Adobe Experience Manager Sites.\n- Deliver custom learning experiences to each learner through unique APIs.\n- Deliver branded experiences across devices using full-custom and low-code tools and white label apps.\n- Execute re-engagement campaigns and monetize training by selling courses to customers and partners using Adobe Marketo Engage and Adobe Commerce integrations.\n\nLearn about on-brand learning"
+    },
+    {
+      "id": "6fb20ddb-f955-488f-b665-57e293d31c8e",
+      "source_url": "https://business.adobe.com/products/learning-manager/adobe-learning-manager.html",
+      "product": "Adobe Learning Manager",
+      "page_type": "Marketing — Product Page",
+      "section_title": "Streamline administrative tasks with powerful automation and workflows.",
+      "heading_path": [
+        "ADOBE LEARNING MANAGER",
+        "Effortless training for learners, simplified work for admins.",
+        "Streamline administrative tasks with powerful automation and workflows."
+      ],
+      "part": 1,
+      "parts_total": 1,
+      "char_count": 520,
+      "token_estimate": 130,
+      "text": "Automate tasks to launch learning programs quickly and efficiently.\n\n- Build adaptable learning plans with predefined triggers, conditional enrollment, and event-based enrollment within nested paths.\n- Automatically create learner groups based on metadata and enroll them into relevant learning paths.\n- Develop multilingual courses to serve a diverse and global learner base.\n- Integrate learning across your organization using Adobe APIs, third-party integrations, and webhooks.\n\nLearn about simplified admin workflows"
+    },
+    {
+      "id": "4f50db5a-f19e-4d95-9c0a-e2d82fe63554",
+      "source_url": "https://business.adobe.com/products/learning-manager/adobe-learning-manager.html",
+      "product": "Adobe Learning Manager",
+      "page_type": "Marketing — Product Page",
+      "section_title": "Power your learning programs with security and scalability features.",
+      "heading_path": [
+        "ADOBE LEARNING MANAGER",
+        "Effortless training for learners, simplified work for admins.",
+        "Power your learning programs with security and scalability features."
+      ],
+      "part": 1,
+      "parts_total": 1,
+      "char_count": 633,
+      "token_estimate": 158,
+      "text": "Design your programs confidently knowing Learning Manager is built with robust security and privacy measures and integrates with all your additional Adobe products.\n\n- Leverage the SOC 2 Type II, Brightcove, Akamai CDN, and FedRAMP certifications within Learning Manager.\n- Integrate with single sign-on providers such as Okta, OneLogin, and Oracle Identity Federation.\n- Connect with other Adobe products, including Experience Manager Sites, Marketo, and Commerce.\n- Support virtually an unlimited number of users with the scalable architecture available on Amazon Web Services, Akamai, and Brightcove.\n\nLearn about enterprise-ready"
+    },
+    {
+      "id": "54d0d27c-c632-45dc-817c-a455b360a577",
+      "source_url": "https://business.adobe.com/products/learning-manager/adobe-learning-manager.html",
+      "product": "Adobe Learning Manager",
+      "page_type": "Marketing — Product Page",
+      "section_title": "Adobe Learning Manager use cases.",
+      "heading_path": [
+        "ADOBE LEARNING MANAGER",
+        "Effortless training for learners, simplified work for admins.",
+        "Adobe Learning Manager use cases."
+      ],
+      "part": 1,
+      "parts_total": 1,
+      "char_count": 239,
+      "token_estimate": 59,
+      "text": "Companies committed to enhancing learning experiences choose Adobe Learning Manager. It goes beyond visual appeal and the user experience to foster engagement, improve retention, and drive administrator efficiency for real business impact."
+    },
+    {
+      "id": "f28f44a2-b1f2-468f-8547-a0ea7be37d94",
+      "source_url": "https://business.adobe.com/products/learning-manager/adobe-learning-manager.html",
+      "product": "Adobe Learning Manager",
+      "page_type": "Marketing — Product Page",
+      "section_title": "Employee training",
+      "heading_path": [
+        "ADOBE LEARNING MANAGER",
+        "Employee training"
+      ],
+      "part": 1,
+      "parts_total": 1,
+      "char_count": 180,
+      "token_estimate": 45,
+      "text": "Upskill your workforce with flexible, personalized, and engaging large-scale training programs. Integrate with Microsoft Teams and Salesforce to infuse learning into everyday work."
+    },
+    {
+      "id": "19cd0059-5708-441f-80aa-aca17dc44b44",
+      "source_url": "https://business.adobe.com/products/learning-manager/adobe-learning-manager.html",
+      "product": "Adobe Learning Manager",
+      "page_type": "Marketing — Product Page",
+      "section_title": "Compliance training",
+      "heading_path": [
+        "ADOBE LEARNING MANAGER",
+        "Compliance training"
+      ],
+      "part": 1,
+      "parts_total": 1,
+      "char_count": 174,
+      "token_estimate": 43,
+      "text": "Keep your teams compliant by automatically assigning courses and scheduling notifications. Give admins and managers custom dashboards to track compliance at a granular level."
+    },
+    {
+      "id": "d56022bb-60b3-4644-a1c6-6359018fc574",
+      "source_url": "https://business.adobe.com/products/learning-manager/adobe-learning-manager.html",
+      "product": "Adobe Learning Manager",
+      "page_type": "Marketing — Product Page",
+      "section_title": "Customer training",
+      "heading_path": [
+        "ADOBE LEARNING MANAGER",
+        "Customer training"
+      ],
+      "part": 1,
+      "parts_total": 1,
+      "char_count": 216,
+      "token_estimate": 54,
+      "text": "Deliver on-brand, immersive learning experiences to improve adoption, drive loyalty, and reduce support costs. Personalize content using AI-powered recommendations based on the product, learner role, and skill level."
+    },
+    {
+      "id": "6592b19f-e75b-427c-8f61-3facf705cc81",
+      "source_url": "https://business.adobe.com/products/learning-manager/adobe-learning-manager.html",
+      "product": "Adobe Learning Manager",
+      "page_type": "Marketing — Product Page",
+      "section_title": "Partner training",
+      "heading_path": [
+        "ADOBE LEARNING MANAGER",
+        "Partner training"
+      ],
+      "part": 1,
+      "parts_total": 1,
+      "char_count": 189,
+      "token_estimate": 47,
+      "text": "Empower your partners and franchisees to drive growth through relevant, on-brand, and updated content. Provide personalized and engaging learning wherever your partners are.\n\nAnalyst report"
+    },
+    {
+      "id": "2e009d97-12fe-4c58-b58b-39cf6c74094d",
+      "source_url": "https://business.adobe.com/products/learning-manager/adobe-learning-manager.html",
+      "product": "Adobe Learning Manager",
+      "page_type": "Marketing — Product Page",
+      "section_title": "IDC names Adobe a Leader for employee learning experience.",
+      "heading_path": [
+        "ADOBE LEARNING MANAGER",
+        "IDC names Adobe a Leader for employee learning experience."
+      ],
+      "part": 1,
+      "parts_total": 1,
+      "char_count": 184,
+      "token_estimate": 46,
+      "text": "Discover why Adobe was recognized as a Leader in IDC MarketScape: Worldwide Employee Experience for Learning Experience Management Vendor Assessment.\n\nRead report | Read Analyst report"
+    },
+    {
+      "id": "029d3c58-15a0-457e-b206-dd0d69b17bd9",
+      "source_url": "https://business.adobe.com/products/learning-manager/adobe-learning-manager.html",
+      "product": "Adobe Learning Manager",
+      "page_type": "Marketing — Product Page",
+      "section_title": "Trusted by enterprises across all industries.",
+      "heading_path": [
+        "ADOBE LEARNING MANAGER",
+        "IDC names Adobe a Leader for employee learning experience.",
+        "Trusted by enterprises across all industries."
+      ],
+      "part": 1,
+      "parts_total": 1,
+      "char_count": 94,
+      "token_estimate": 23,
+      "text": "Content as a Service v3 - Learning Manager Customer Stories - Wednesday, May 13, 2026 at 15:54"
+    },
+    {
+      "id": "fc6c4d38-cbdf-4345-bb58-398754cca5de",
+      "source_url": "https://business.adobe.com/products/learning-manager/adobe-learning-manager.html",
+      "product": "Adobe Learning Manager",
+      "page_type": "Marketing — Product Page",
+      "section_title": "Powerful additions to Adobe Learning Manager.",
+      "heading_path": [
+        "ADOBE LEARNING MANAGER",
+        "IDC names Adobe a Leader for employee learning experience.",
+        "Powerful additions to Adobe Learning Manager."
+      ],
+      "part": 1,
+      "parts_total": 1,
+      "char_count": 113,
+      "token_estimate": 28,
+      "text": "Make your learning impactful with AI-powered content creation to drive engaging and scalable virtual experiences."
+    },
+    {
+      "id": "020f52c4-f4e3-4d5c-ba53-ffacce4c0546",
+      "source_url": "https://business.adobe.com/products/learning-manager/adobe-learning-manager.html",
+      "product": "Adobe Learning Manager",
+      "page_type": "Marketing — Product Page",
+      "section_title": "Adobe Captivate",
+      "heading_path": [
+        "ADOBE LEARNING MANAGER",
+        "Adobe Captivate"
+      ],
+      "part": 1,
+      "parts_total": 1,
+      "char_count": 368,
+      "token_estimate": 92,
+      "text": "Create interactive learning content with the intuitive user interface of Adobe Captivate. Choose from beautiful design options and ready-to-go slides and assets to quickly create and publish remarkable courses. Captivate also automatically adapts content for various screens so you can author once but deliver everywhere.\n\nLearn more | Learn more about Adobe Captivate"
+    },
+    {
+      "id": "2f1c4756-016d-4ff1-8cef-f5a400a60408",
+      "source_url": "https://business.adobe.com/products/learning-manager/adobe-learning-manager.html",
+      "product": "Adobe Learning Manager",
+      "page_type": "Marketing — Product Page",
+      "section_title": "Adobe Connect",
+      "heading_path": [
+        "ADOBE LEARNING MANAGER",
+        "Adobe Connect"
+      ],
+      "part": 1,
+      "parts_total": 1,
+      "char_count": 323,
+      "token_estimate": 80,
+      "text": "Build immersive and engaging live virtual training experiences that stand out. Combine on-demand and live training for flexible blended learning programs. Connect also gives you a consolidated view and unified reporting on organizational learning through seamless data exchange.\n\nLearn more | Learn more about Adobe Connect"
+    },
+    {
+      "id": "77a78cb2-cf36-46b1-b8ba-86f4de1fb495",
+      "source_url": "https://business.adobe.com/products/learning-manager/adobe-learning-manager.html",
+      "product": "Adobe Learning Manager",
+      "page_type": "Marketing — Product Page",
+      "section_title": "Amplify your learning strategy with native Adobe integrations.",
+      "heading_path": [
+        "ADOBE LEARNING MANAGER",
+        "Adobe Connect",
+        "Amplify your learning strategy with native Adobe integrations."
+      ],
+      "part": 1,
+      "parts_total": 1,
+      "char_count": 135,
+      "token_estimate": 33,
+      "text": "Deliver branded, personalized & monetizable learning experiences with Adobe Learning Manager’s native integrations with Adobe products."
+    },
+    {
+      "id": "63a0f83d-933a-44e6-a7ab-0560d04850ff",
+      "source_url": "https://business.adobe.com/products/learning-manager/adobe-learning-manager.html",
+      "product": "Adobe Learning Manager",
+      "page_type": "Marketing — Product Page",
+      "section_title": "Learning Manager + Adobe Experience Manager Sites",
+      "heading_path": [
+        "ADOBE LEARNING MANAGER",
+        "Learning Manager + Adobe Experience Manager Sites"
+      ],
+      "part": 1,
+      "parts_total": 1,
+      "char_count": 213,
+      "token_estimate": 53,
+      "text": "Create fully branded learning portals by embedding Learning Manager objects within Adobe Experience Manager (AEM) Sites, with minimal technical effort.\n\nLearn more | Learn more about Adobe Experience Manager Sites"
+    },
+    {
+      "id": "4b30b465-23f2-4d53-96f6-a94bfb7172b8",
+      "source_url": "https://business.adobe.com/products/learning-manager/adobe-learning-manager.html",
+      "product": "Adobe Learning Manager",
+      "page_type": "Marketing — Product Page",
+      "section_title": "Learning Manager + Adobe Marketo Engage",
+      "heading_path": [
+        "ADOBE LEARNING MANAGER",
+        "Learning Manager + Adobe Marketo Engage"
+      ],
+      "part": 1,
+      "parts_total": 1,
+      "char_count": 196,
+      "token_estimate": 49,
+      "text": "Leverage your learning data to power automated personalized Marketo campaigns to target your customers and partners with meaningful information.\n\nLearn more | Learn more about Adobe Marketo Engage"
+    },
+    {
+      "id": "184e39cc-fbd7-42ad-bccc-5bcd7ecf32f8",
+      "source_url": "https://business.adobe.com/products/learning-manager/adobe-learning-manager.html",
+      "product": "Adobe Learning Manager",
+      "page_type": "Marketing — Product Page",
+      "section_title": "Learning Manager + Adobe Commerce",
+      "heading_path": [
+        "ADOBE LEARNING MANAGER",
+        "Learning Manager + Adobe Commerce"
+      ],
+      "part": 1,
+      "parts_total": 1,
+      "char_count": 210,
+      "token_estimate": 52,
+      "text": "Monetize your learning strategy with your customers and partners by integrating with Adobe Commerce to create personalized, high-performance storefront experiences.\n\nLearn more | Learn more about Adobe Commerce"
+    },
+    {
+      "id": "d28bed4d-c7da-4f58-98d1-6804831f6a23",
+      "source_url": "https://business.adobe.com/products/learning-manager/adobe-learning-manager.html",
+      "product": "Adobe Learning Manager",
+      "page_type": "Marketing — Product Page",
+      "section_title": "Dive deeper into Adobe Learning Manager.",
+      "heading_path": [
+        "ADOBE LEARNING MANAGER",
+        "Learning Manager + Adobe Commerce",
+        "Dive deeper into Adobe Learning Manager."
+      ],
+      "part": 1,
+      "parts_total": 1,
+      "char_count": 89,
+      "token_estimate": 22,
+      "text": "https://main--da-bacom--adobecom.aem.live/fragments/products/cards/rtdcp/learning-manager"
+    }
+  ]
+}
